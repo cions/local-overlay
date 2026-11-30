@@ -10,10 +10,10 @@ CRATES="
 	aes-gcm@0.10.3
 	aes-kw@0.2.1
 	aes@0.8.4
-	ahash@0.8.14
+	ahash@0.8.15
 	aho-corasick@1.1.5
 	alloca@0.4.0
-	allocator-api2@0.2.21
+	allocator-api2@0.2.22
 	ambient-authority@0.0.2
 	ambient-id@0.0.11
 	android_system_properties@0.1.6
@@ -29,7 +29,7 @@ CRATES="
 	anyhow@1.0.105
 	argon2@0.5.3
 	arraydeque@0.5.1
-	arrayvec@0.7.8
+	arrayvec@0.7.9
 	assert-json-diff@2.0.2
 	assert_cmd@2.2.2
 	astral-reqwest-middleware@0.5.1
@@ -84,7 +84,7 @@ CRATES="
 	cast5@0.11.1
 	cast@0.3.0
 	cbc@0.1.2
-	cc@1.11.3
+	cc@1.12.0
 	cexpr@0.6.0
 	cfb-mode@0.8.2
 	cfg-if@1.0.5
@@ -149,7 +149,7 @@ CRATES="
 	cty@0.2.2
 	curve25519-dalek-derive@0.1.1
 	curve25519-dalek@4.1.3
-	curve25519-dalek@5.0.0
+	curve25519-dalek@5.1.0
 	cx448@0.1.1
 	darling@0.20.11
 	darling@0.24.1
@@ -213,7 +213,7 @@ CRATES="
 	fiat-crypto@0.2.9
 	fiat-crypto@0.3.0
 	filetime@0.2.29
-	find-msvc-tools@0.1.15
+	find-msvc-tools@0.1.16
 	flagset@0.4.7
 	flate2@1.1.11
 	fnv@1.0.7
@@ -305,7 +305,7 @@ CRATES="
 	io-extras@0.19.0
 	io-lifetimes@2.0.4
 	io-lifetimes@3.0.1
-	ipnet@2.12.2
+	ipnet@2.12.3
 	is-docker@0.2.0
 	is-terminal@0.4.17
 	is-wsl@0.4.0
@@ -421,7 +421,7 @@ CRATES="
 	option-ext@0.2.0
 	ordered-float@2.10.1
 	os_display@0.1.4
-	owo-colors@4.4.0
+	owo-colors@4.4.2
 	p256@0.13.2
 	p256@0.14.0
 	p384@0.13.1
@@ -478,7 +478,9 @@ CRATES="
 	project-root@0.2.2
 	proptest@1.12.0
 	prost-derive@0.12.6
+	prost-derive@0.14.6
 	prost@0.12.6
+	prost@0.14.6
 	pubgrub@0.4.0
 	qrcode@0.15.0
 	quick-xml@0.41.0
@@ -520,7 +522,7 @@ CRATES="
 	rmp@0.8.15
 	rsa@0.9.10
 	rsqlite-vfs@0.2.0
-	rusqlite@0.42.0
+	rusqlite@0.43.0
 	rustc-demangle@0.1.28
 	rustc-hash@1.1.0
 	rustc-hash@2.1.3
@@ -605,7 +607,7 @@ CRATES="
 	snafu@0.9.2
 	socket2@0.5.10
 	socket2@0.6.5
-	spdx@0.13.6
+	spdx@0.13.7
 	spin@0.10.1
 	spin@0.9.9
 	spki@0.7.3
@@ -810,7 +812,7 @@ CRATES="
 	zerotrie@0.2.5
 	zerovec-derive@0.11.7
 	zerovec@0.11.9
-	zip@9.8.2
+	zip@9.9.0
 	zlib-rs@0.6.9
 	zmij@1.0.23
 	zopfli@0.8.4
