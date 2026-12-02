@@ -572,7 +572,7 @@ CRATES="
 	sha1@0.11.0
 	sha2-asm@0.6.4
 	sha2@0.10.9
-	sha2@0.11.2
+	sha2@0.11.3
 	sha3@0.10.9
 	sharded-slab@0.1.7
 	shell-words@1.1.1
@@ -640,7 +640,7 @@ CRATES="
 	synstructure@0.14.0
 	sys_traits@0.1.29
 	sys_traits_macros@0.1.0
-	sysinfo@0.40.4
+	sysinfo@0.40.5
 	tabled@0.22.0
 	tabled_derive@0.12.0
 	tap@1.0.1
@@ -756,10 +756,12 @@ CRATES="
 	windows-future@0.3.2
 	windows-implement@0.60.2
 	windows-interface@0.59.3
+	windows-link@0.101.0
 	windows-link@0.2.1
 	windows-numerics@0.3.1
 	windows-result@0.4.1
 	windows-strings@0.5.1
+	windows-sys@0.101.0
 	windows-sys@0.52.0
 	windows-sys@0.59.0
 	windows-sys@0.60.2
