@@ -16,16 +16,16 @@ CRATES="
 	allocator-api2@0.2.22
 	ambient-authority@0.0.2
 	ambient-id@0.0.11
-	android_system_properties@0.1.6
+	android_system_properties@0.1.7
 	anes@0.1.6
 	annotate-snippets@0.12.18
 	ansi-str@0.9.0
 	ansitok@0.3.0
-	anstream@1.0.0
-	anstyle-parse@1.0.0
-	anstyle-query@1.1.5
-	anstyle-wincon@3.0.11
-	anstyle@1.0.14
+	anstream@1.0.1
+	anstyle-parse@1.0.1
+	anstyle-query@1.1.6
+	anstyle-wincon@3.0.12
+	anstyle@1.0.15
 	anyhow@1.0.105
 	argon2@0.5.3
 	arraydeque@0.5.1
@@ -75,7 +75,7 @@ CRATES="
 	buffer-redux@1.1.0
 	bumpalo@3.20.4
 	bytecount@0.6.9
-	byteorder@1.5.0
+	byteorder@1.5.1
 	bytes@1.12.2
 	camellia@0.1.0
 	cap-primitives@4.0.3
@@ -105,7 +105,7 @@ CRATES="
 	cmake@0.1.58
 	cmov@0.5.4
 	cms@0.2.3
-	colorchoice@1.0.5
+	colorchoice@1.0.6
 	colored@3.1.1
 	combine@4.6.9
 	command-extra@1.5.0
@@ -219,7 +219,7 @@ CRATES="
 	fnv@1.0.7
 	foldhash@0.2.0
 	form_urlencoded@1.2.3
-	fs-set-times@0.20.3
+	fs-set-times@0.20.4
 	fs_extra@1.3.0
 	funty@2.0.0
 	futures-channel@0.3.34
@@ -268,7 +268,7 @@ CRATES="
 	http-body@1.1.0
 	http-range-header@0.3.1
 	http@0.2.12
-	http@1.5.0
+	http@1.6.0
 	httparse@1.10.1
 	httpdate@1.0.3
 	humantime@2.4.0
@@ -280,7 +280,7 @@ CRATES="
 	hyper@1.13.0
 	iana-time-zone-haiku@0.1.2
 	iana-time-zone@0.1.65
-	icu_collator@2.4.0
+	icu_collator@2.4.1
 	icu_collator_data@2.4.0
 	icu_collections@2.4.0
 	icu_locale_core@2.4.0
@@ -302,9 +302,9 @@ CRATES="
 	inout@0.1.4
 	inout@0.2.6
 	insta@1.49.0
-	io-extras@0.19.0
+	io-extras@0.19.1
 	io-lifetimes@2.0.4
-	io-lifetimes@3.0.1
+	io-lifetimes@3.0.2
 	ipnet@2.12.3
 	is-docker@0.2.0
 	is-terminal@0.4.17
@@ -317,15 +317,15 @@ CRATES="
 	itertools@0.15.0
 	itoa@1.0.19
 	jiff-core@0.1.8
-	jiff-core@1.0.2
+	jiff-core@1.1.0
 	jiff-static@0.2.46
-	jiff-static@1.0.3
+	jiff-static@1.1.0
 	jiff-tzdb-platform@0.1.3
 	jiff-tzdb-platform@1.0.0
 	jiff-tzdb@0.1.10
 	jiff-tzdb@1.0.0
 	jiff@0.2.46
-	jiff@1.0.3
+	jiff@1.1.0
 	jni-macros@0.22.4
 	jni-sys-macros@0.4.1
 	jni-sys@0.4.1
@@ -359,6 +359,7 @@ CRATES="
 	lock_api@0.4.14
 	log@0.4.35
 	lru-slab@0.1.3
+	lzma-rust2@0.26.0
 	matchers@0.2.0
 	matchit@0.7.3
 	matchit@0.8.4
@@ -448,7 +449,7 @@ CRATES="
 	phf_generator@0.11.3
 	phf_shared@0.11.3
 	pin-project-internal@1.2.0
-	pin-project-lite@0.2.18
+	pin-project-lite@0.2.19
 	pin-project@1.2.0
 	pipe-trait@0.4.0
 	pkcs1@0.7.5
@@ -535,8 +536,9 @@ CRATES="
 	rustls-platform-verifier-android@0.2.0
 	rustls-platform-verifier@0.7.1
 	rustls-webpki@0.103.17
-	rustls@0.23.46
+	rustls@0.23.48
 	rustversion@1.0.23
+	ryu-js@1.0.4
 	ryu@1.0.23
 	same-file@1.0.6
 	schannel@0.1.30
@@ -557,6 +559,7 @@ CRATES="
 	serde_core@1.0.229
 	serde_derive@1.0.229
 	serde_json@1.0.154
+	serde_json_canonicalizer@0.4.1
 	serde_path_to_error@0.1.20
 	serde_plain@1.0.2
 	serde_spanned@1.1.3
@@ -584,21 +587,21 @@ CRATES="
 	signature@2.2.0
 	signature@3.0.0
 	signed_note@0.2.0
-	sigstore-bundle@0.17.0
-	sigstore-crypto@0.17.0
-	sigstore-fulcio@0.17.0
-	sigstore-merkle@0.17.0
-	sigstore-oidc@0.17.0
-	sigstore-rekor@0.17.0
-	sigstore-sign@0.17.0
-	sigstore-trust-root@0.17.0
-	sigstore-tsa@0.17.0
-	sigstore-tuf@0.17.0
-	sigstore-types@0.17.0
+	sigstore-bundle@0.18.0
+	sigstore-crypto@0.18.0
+	sigstore-fulcio@0.18.0
+	sigstore-oidc@0.18.0
+	sigstore-rekor@0.18.0
+	sigstore-sign@0.18.0
+	sigstore-trust-root@0.18.0
+	sigstore-tsa@0.18.0
+	sigstore-tuf@0.18.0
+	sigstore-types@0.18.0
 	simd-adler32@0.3.10
 	simd_cesu8@1.2.0
 	simdutf8@0.1.5
 	similar@2.7.0
+	similar@3.2.1
 	siphasher@1.0.4
 	slab@0.4.12
 	smallvec@1.16.6
@@ -764,30 +767,20 @@ CRATES="
 	windows-sys@0.101.0
 	windows-sys@0.52.0
 	windows-sys@0.59.0
-	windows-sys@0.60.2
 	windows-sys@0.61.2
 	windows-targets@0.52.6
-	windows-targets@0.53.5
 	windows-threading@0.2.1
 	windows@0.62.2
 	windows_aarch64_gnullvm@0.52.6
-	windows_aarch64_gnullvm@0.53.1
 	windows_aarch64_msvc@0.52.6
-	windows_aarch64_msvc@0.53.1
 	windows_i686_gnu@0.52.6
-	windows_i686_gnu@0.53.1
 	windows_i686_gnullvm@0.52.6
-	windows_i686_gnullvm@0.53.1
 	windows_i686_msvc@0.52.6
-	windows_i686_msvc@0.53.1
 	windows_x86_64_gnu@0.52.6
-	windows_x86_64_gnu@0.53.1
 	windows_x86_64_gnullvm@0.52.6
-	windows_x86_64_gnullvm@0.53.1
 	windows_x86_64_msvc@0.52.6
-	windows_x86_64_msvc@0.53.1
 	winnow@1.0.5
-	winx@0.36.4
+	winx@0.36.5
 	wit-bindgen@0.57.1
 	wnaf@0.14.1
 	write16@1.0.0
