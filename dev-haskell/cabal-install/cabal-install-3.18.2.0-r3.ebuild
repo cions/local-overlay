@@ -52,7 +52,7 @@ CABAL_PACKAGES="
 	primitive-0.9.1.0@1
 	process-1.6.30.0@0
 	QuickCheck-2.16.0.0@0
-	random-1.3.1@0
+	random-1.3.1@1
 	regex-base-0.94.0.3@0
 	regex-posix-0.96.0.2@0
 	rere-0.2.0.2@2
