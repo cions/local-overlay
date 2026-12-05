@@ -1,0 +1,22 @@
+--- a/hadrian/src/Settings/Default.hs
++++ b/hadrian/src/Settings/Default.hs
+@@ -80,15 +80,18 @@
+ stage0Packages :: Action [Package]
+ stage0Packages = do
+     cross <- flag CrossCompiling
+-    return $ [ cabalSyntax
++    return $ [ binary
++             , cabalSyntax
+              , cabal
+              , compiler
++             , containers
+              , directory -- depends on filepath, fileIo
+              , filepath -- depends on os-string
+              , fileio
+              , ghc
+              , ghcBoot
+              , ghcBootThNext
++             , ghcHeap
+              , ghcPkg
+              , ghcPlatform
+              , ghcToolchain

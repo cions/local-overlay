@@ -15,10 +15,10 @@ CABAL_PACKAGES="
 	js-flot-0.8.3@0
 	js-jquery-3.7.1@0
 	primitive-0.9.1.0@1
-	random-1.3.1@0
+	random-1.3.1@1
 	shake-0.19.9@0
-	splitmix-0.1.3.2@0
-	unordered-containers-0.2.21@2
+	splitmix-0.1.1@0
+	unordered-containers-0.2.21.1@0
 	utf8-string-1.0.2@0
 "
 
@@ -62,6 +62,10 @@ BDEPEND="
 		dev-haskell/cabal-install
 	)
 "
+
+PATCHES=(
+	"${FILESDIR}"/ghc-9.14.2-system-bootstrap.patch
+)
 
 QA_PRESTRIPPED='.*\.so'
 
