@@ -10,7 +10,7 @@ CRATES="
 	aes-gcm@0.10.3
 	aes-kw@0.2.1
 	aes@0.8.4
-	ahash@0.8.15
+	ahash@0.8.16
 	aho-corasick@1.1.5
 	alloca@0.4.0
 	allocator-api2@0.2.22
@@ -84,7 +84,7 @@ CRATES="
 	cast5@0.11.1
 	cast@0.3.0
 	cbc@0.1.2
-	cc@1.12.0
+	cc@1.13.0
 	cexpr@0.6.0
 	cfb-mode@0.8.2
 	cfg-if@1.0.5
@@ -111,7 +111,7 @@ CRATES="
 	command-extra@1.5.0
 	compression-codecs@0.4.49
 	compression-core@0.4.34
-	console@0.16.6
+	console@0.16.7
 	const-oid@0.10.3
 	const-oid@0.9.6
 	const_format@0.2.37
@@ -130,6 +130,8 @@ CRATES="
 	crc24@0.1.6
 	crc32fast@1.5.6
 	crc@3.4.0
+	creusot-std-proc@0.15.0
+	creusot-std@0.15.0
 	criterion-plot@0.8.2
 	criterion@0.8.2
 	crossbeam-deque@0.8.8
@@ -140,12 +142,12 @@ CRATES="
 	crossterm_winapi@0.9.1
 	crunchy@0.2.4
 	crypto-bigint@0.5.5
-	crypto-bigint@0.7.11
+	crypto-bigint@0.7.12
 	crypto-common@0.1.7
 	crypto-common@0.2.2
 	ctor@1.0.14
 	ctr@0.9.2
-	ctutils@0.4.8
+	ctutils@0.4.9
 	cty@0.2.2
 	curve25519-dalek-derive@0.1.1
 	curve25519-dalek@4.1.3
@@ -213,7 +215,7 @@ CRATES="
 	fiat-crypto@0.2.9
 	fiat-crypto@0.3.0
 	filetime@0.2.29
-	find-msvc-tools@0.1.16
+	find-msvc-tools@0.1.17
 	flagset@0.4.7
 	flate2@1.1.11
 	fnv@1.0.7
@@ -333,8 +335,7 @@ CRATES="
 	jobserver@0.1.35
 	js-sys@0.3.107
 	json5@1.3.8
-	jsonc-parser@0.34.0
-	junction@1.4.2
+	jsonc-parser@0.34.2
 	junction@2.1.0
 	k256@0.13.4
 	keccak@0.1.6
@@ -366,7 +367,7 @@ CRATES="
 	maybe-owned@0.3.4
 	md-5@0.10.6
 	md-5@0.11.0
-	memchr@2.8.3
+	memchr@2.8.4
 	miette-derive@5.10.0
 	miette-derive@7.6.0
 	miette@5.10.0
@@ -436,6 +437,7 @@ CRATES="
 	password-hash@0.5.0
 	path-dedot@3.1.1
 	pathdiff@0.2.3
+	pearlite-syn@0.15.0
 	peeking_take_while@0.1.2
 	pem-rfc7468@0.7.0
 	pem-rfc7468@1.0.0
@@ -508,7 +510,7 @@ CRATES="
 	redox_users@0.5.3
 	ref-cast-impl@1.0.27
 	ref-cast@1.0.27
-	reflink-copy@0.1.33
+	reflink-copy@0.1.34
 	regex-automata@0.4.19
 	regex-syntax@0.8.12
 	regex@1.13.2
@@ -526,7 +528,7 @@ CRATES="
 	rusqlite@0.43.0
 	rustc-demangle@0.1.28
 	rustc-hash@1.1.0
-	rustc-hash@2.1.3
+	rustc-hash@2.1.4
 	rustc_version@0.4.1
 	rustix-linux-procfs@0.1.1
 	rustix@0.38.44
@@ -558,7 +560,7 @@ CRATES="
 	serde@1.0.229
 	serde_core@1.0.229
 	serde_derive@1.0.229
-	serde_json@1.0.154
+	serde_json@1.0.157
 	serde_json_canonicalizer@0.4.1
 	serde_path_to_error@0.1.20
 	serde_plain@1.0.2
@@ -582,7 +584,7 @@ CRATES="
 	shlex@1.3.0
 	shlex@2.0.1
 	signal-hook-mio@0.2.5
-	signal-hook-registry@1.4.8
+	signal-hook-registry@1.4.9
 	signal-hook@0.3.18
 	signature@2.2.0
 	signature@3.0.0
@@ -639,9 +641,9 @@ CRATES="
 	syn@2.0.119
 	syn@3.0.10
 	sync_wrapper@0.1.2
-	sync_wrapper@1.0.2
+	sync_wrapper@1.0.3
 	synstructure@0.14.0
-	sys_traits@0.1.29
+	sys_traits@0.1.30
 	sys_traits_macros@0.1.0
 	sysinfo@0.40.5
 	tabled@0.22.0
@@ -748,7 +750,7 @@ CRATES="
 	webpki-root-certs@1.0.12
 	webpki-roots@1.0.12
 	which@4.4.2
-	which@8.0.6
+	which@8.0.7
 	whoami@2.1.3
 	winapi-i686-pc-windows-gnu@0.4.0
 	winapi-util@0.1.11
@@ -826,7 +828,7 @@ declare -A GIT_CRATES=(
 	[libsql-sys]='https://github.com/pnpm/libsql;ab8a7516c7d32d6fdd0f68d59956c6233f9f11d4;libsql-%commit%/libsql-sys'
 	[libsql]='https://github.com/pnpm/libsql;ab8a7516c7d32d6fdd0f68d59956c6233f9f11d4;libsql-%commit%/libsql'
 	[libsql_replication]='https://github.com/pnpm/libsql;ab8a7516c7d32d6fdd0f68d59956c6233f9f11d4;libsql-%commit%/libsql-replication'
-	[node-semver]='https://github.com/pnpm/node-semver-rs;3d74d6b7f4de1de2006cf2f7663aac09de65b1f6;node-semver-rs-%commit%'
+	[node-semver]='https://github.com/pnpm/node-semver-rs;d7e467fbdc3af8127ab208809a66c3946cb5d7af;node-semver-rs-%commit%'
 )
 
 RUST_MIN_VER="1.97.0"
@@ -844,7 +846,7 @@ LICENSE="MIT"
 # Dependent crate licenses
 LICENSE+="
 	Apache-2.0 Apache-2.0-with-LLVM-exceptions BSD-2 BSD Boost-1.0
-	CDLA-Permissive-2.0 ISC MIT MPL-2.0 Unicode-3.0 ZLIB
+	CDLA-Permissive-2.0 ISC LGPL-2.1+ MIT MPL-2.0 Unicode-3.0 ZLIB
 "
 SLOT="0"
 KEYWORDS="~amd64"
