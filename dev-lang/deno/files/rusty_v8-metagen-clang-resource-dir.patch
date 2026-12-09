@@ -1,0 +1,11 @@
+--- a/v8/BUILD.gn
++++ b/v8/BUILD.gn
+@@ -2544,7 +2544,7 @@
+ 
+   # The clang toolchain's resource dir contains builting headers
+   # include/{stddef.h,stdarg.h,...}.
+-  _metagen_clang_resource_dir = "$clang_base_path/lib/clang/$clang_version"
++  _metagen_clang_resource_dir = "$clang_base_path/../../clang/$clang_version"
+ 
+   # The headers are parsed with v8_base_without_compiler's flags.
+   _metagen_flags_target = ":v8_base_without_compiler"
