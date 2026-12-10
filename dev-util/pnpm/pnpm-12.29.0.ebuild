@@ -58,21 +58,21 @@ CRATES="
 	bcrypt@0.19.3
 	bincode@1.3.3
 	bindgen@0.66.1
-	bitfields-impl@1.0.3
-	bitfields@1.0.3
+	bitfields-impl@3.2.4
+	bitfields@3.2.4
 	bitflags@1.3.2
 	bitflags@2.13.2
 	bitvec@1.1.1
 	blake2@0.10.6
 	block-buffer@0.10.4
-	block-buffer@0.12.1
+	block-buffer@0.12.2
 	block-padding@0.3.3
 	blowfish@0.10.0
 	blowfish@0.9.1
 	boxcar@0.2.14
 	bs58@0.5.1
 	bstr@1.14.0
-	buffer-redux@1.1.0
+	buffer-redux@2.0.0
 	bumpalo@3.20.4
 	bytecount@0.6.9
 	byteorder@1.5.1
@@ -107,11 +107,11 @@ CRATES="
 	cms@0.2.3
 	colorchoice@1.0.6
 	colored@3.1.1
-	combine@4.6.9
+	combine@4.6.10
 	command-extra@1.5.0
 	compression-codecs@0.4.49
 	compression-core@0.4.34
-	console@0.16.7
+	console@0.16.8
 	const-oid@0.10.3
 	const-oid@0.9.6
 	const_format@0.2.37
@@ -127,7 +127,6 @@ CRATES="
 	cpufeatures@0.3.1
 	crc-catalog@2.5.0
 	crc-fast@1.10.0
-	crc24@0.1.6
 	crc32fast@1.5.6
 	crc@3.4.0
 	creusot-std-proc@0.15.0
@@ -173,7 +172,7 @@ CRATES="
 	derive_more-impl@2.1.1
 	derive_more@2.1.1
 	des@0.8.1
-	dialoguer@0.12.0
+	dialoguer@0.12.1
 	diff@0.1.13
 	difflib@0.4.0
 	diffy@0.5.2
@@ -238,7 +237,8 @@ CRATES="
 	gethostname@1.1.0
 	getrandom@0.2.17
 	getrandom@0.3.4
-	getrandom@0.4.3
+	getrandom@0.4.4
+	getset@0.1.7
 	ghash@0.5.1
 	gimli@0.34.0
 	glob@0.3.4
@@ -279,7 +279,7 @@ CRATES="
 	hyper-timeout@0.4.1
 	hyper-util@0.1.21
 	hyper@0.14.32
-	hyper@1.13.0
+	hyper@1.13.1
 	iana-time-zone-haiku@0.1.2
 	iana-time-zone@0.1.65
 	icu_collator@2.4.1
@@ -319,15 +319,15 @@ CRATES="
 	itertools@0.15.0
 	itoa@1.0.19
 	jiff-core@0.1.8
-	jiff-core@1.1.0
+	jiff-core@1.1.1
 	jiff-static@0.2.46
-	jiff-static@1.1.0
+	jiff-static@1.1.1
 	jiff-tzdb-platform@0.1.3
 	jiff-tzdb-platform@1.0.0
 	jiff-tzdb@0.1.10
 	jiff-tzdb@1.0.0
 	jiff@0.2.46
-	jiff@1.1.0
+	jiff@1.1.1
 	jni-macros@0.22.4
 	jni-sys-macros@0.4.1
 	jni-sys@0.4.1
@@ -381,10 +381,10 @@ CRATES="
 	monch@0.6.0
 	multiversion_no_op@1.0.0
 	napi-build@2.7.0
-	napi-derive-backend@8.0.0
-	napi-derive@3.7.2
+	napi-derive-backend@9.0.0
+	napi-derive@3.8.0
 	napi-sys@3.4.1
-	napi@3.16.3
+	napi@3.17.0
 	nix@0.29.0
 	nix@0.31.4
 	nix@0.32.0
@@ -410,7 +410,7 @@ CRATES="
 	objc2-system-configuration@0.3.2
 	objc2@0.6.5
 	object@0.40.0
-	object@0.41.0
+	object@0.41.1
 	object_store@0.14.2
 	ocb3@0.1.0
 	once_cell@1.21.4
@@ -445,7 +445,7 @@ CRATES="
 	pep440_rs@0.7.3
 	pep508_rs@0.9.2
 	percent-encoding@2.3.2
-	pgp@0.21.1
+	pgp@0.22.0
 	phf@0.11.3
 	phf_codegen@0.11.3
 	phf_generator@0.11.3
@@ -492,7 +492,7 @@ CRATES="
 	quinn@0.11.12
 	quote@1.0.47
 	r-efi@5.3.0
-	r-efi@6.0.0
+	r-efi@7.2.0
 	radium@0.7.0
 	rand@0.10.4
 	rand@0.8.8
@@ -543,7 +543,7 @@ CRATES="
 	ryu-js@1.0.4
 	ryu@1.0.23
 	same-file@1.0.6
-	schannel@0.1.30
+	schannel@0.1.31
 	schemars@0.9.0
 	schemars@1.2.3
 	scopeguard@1.2.0
@@ -557,9 +557,9 @@ CRATES="
 	serde-saphyr@2.2.0
 	serde-untagged@0.1.9
 	serde-value@0.7.0
-	serde@1.0.229
-	serde_core@1.0.229
-	serde_derive@1.0.229
+	serde@1.0.230
+	serde_core@1.0.230
+	serde_derive@1.0.230
 	serde_json@1.0.157
 	serde_json_canonicalizer@0.4.1
 	serde_path_to_error@0.1.20
@@ -600,7 +600,7 @@ CRATES="
 	sigstore-tuf@0.18.0
 	sigstore-types@0.18.0
 	simd-adler32@0.3.10
-	simd_cesu8@1.2.0
+	simd_cesu8@1.2.1
 	simdutf8@0.1.5
 	similar@2.7.0
 	similar@3.2.1
@@ -612,7 +612,7 @@ CRATES="
 	snafu@0.9.2
 	socket2@0.5.10
 	socket2@0.6.5
-	spdx@0.13.7
+	spdx@0.13.8
 	spin@0.10.1
 	spin@0.9.9
 	spki@0.7.3
@@ -713,7 +713,7 @@ CRATES="
 	unicode-properties@0.1.5
 	unicode-script@0.5.9
 	unicode-security@0.1.3
-	unicode-segmentation@1.13.3
+	unicode-segmentation@1.14.0
 	unicode-width@0.1.14
 	unicode-width@0.2.3
 	unicode-xid@0.2.6
@@ -735,6 +735,7 @@ CRATES="
 	vte@0.14.1
 	wait-timeout@0.2.1
 	walkdir@2.5.1
+	walkdir@3.1.0
 	want@0.3.2
 	wasi@0.11.1+wasi-snapshot-preview1
 	wasip2@1.0.4+wasi-0.2.12
