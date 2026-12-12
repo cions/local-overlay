@@ -198,6 +198,7 @@ src_configure() {
 		"proprietary_codecs=$(usex proprietary-codecs true false)"
 		"safe_browsing_use_unrar=false"
 		"treat_warnings_as_errors=false"
+		"use_alloc_token=false"
 		"use_cups=$(usex cups true false)"
 		"use_kerberos=false"
 		"use_sysroot=false"
