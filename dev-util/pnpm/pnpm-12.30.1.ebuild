@@ -10,7 +10,7 @@ CRATES="
 	aes-gcm@0.10.3
 	aes-kw@0.2.1
 	aes@0.8.4
-	ahash@0.8.16
+	ahash@0.8.17
 	aho-corasick@1.1.5
 	alloca@0.4.0
 	allocator-api2@0.2.22
@@ -40,9 +40,9 @@ CRATES="
 	async-trait@0.1.92
 	atoi@2.0.0
 	atomic-waker@1.1.2
-	autocfg@1.5.1
-	aws-lc-rs@1.19.0
-	aws-lc-sys@0.47.0
+	autocfg@1.5.2
+	aws-lc-rs@1.20.0
+	aws-lc-sys@0.48.0
 	axum-core@0.3.4
 	axum-core@0.5.6
 	axum@0.6.20
@@ -84,13 +84,13 @@ CRATES="
 	cast5@0.11.1
 	cast@0.3.0
 	cbc@0.1.2
-	cc@1.13.0
+	cc@1.14.0
 	cexpr@0.6.0
 	cfb-mode@0.8.2
 	cfg-if@1.0.5
 	cfg_aliases@0.2.2
 	chacha20@0.10.2
-	chrono@0.4.45
+	chrono@0.4.46
 	ciborium-io@0.2.2
 	ciborium-ll@0.2.2
 	ciborium@0.2.2
@@ -107,7 +107,6 @@ CRATES="
 	cms@0.2.3
 	colorchoice@1.0.6
 	colored@3.1.1
-	combine@4.6.10
 	command-extra@1.5.0
 	compression-codecs@0.4.49
 	compression-core@0.4.34
@@ -124,7 +123,7 @@ CRATES="
 	core_detect@1.0.0
 	cpubits@0.1.1
 	cpufeatures@0.2.17
-	cpufeatures@0.3.1
+	cpufeatures@0.3.2
 	crc-catalog@2.5.0
 	crc-fast@1.10.0
 	crc32fast@1.5.6
@@ -144,7 +143,7 @@ CRATES="
 	crypto-bigint@0.7.12
 	crypto-common@0.1.7
 	crypto-common@0.2.2
-	ctor@1.0.14
+	ctor@1.0.15
 	ctr@0.9.2
 	ctutils@0.4.9
 	cty@0.2.2
@@ -189,7 +188,7 @@ CRATES="
 	dyn-clone@1.0.20
 	eax@0.5.0
 	ecdsa@0.16.9
-	ecdsa@0.17.0
+	ecdsa@0.17.1
 	ed25519-dalek@2.2.0
 	ed25519-dalek@3.0.0
 	ed25519@2.2.3
@@ -201,7 +200,7 @@ CRATES="
 	encoding_rs@0.8.44
 	encoding_rs_io@0.1.8
 	equivalent@1.0.3
-	erased-serde@0.4.11
+	erased-serde@0.4.12
 	errno@0.3.15
 	etcetera@0.11.0
 	event-listener@5.4.2
@@ -214,14 +213,13 @@ CRATES="
 	fiat-crypto@0.2.9
 	fiat-crypto@0.3.0
 	filetime@0.2.29
-	find-msvc-tools@0.1.17
+	find-msvc-tools@0.1.18
 	flagset@0.4.7
 	flate2@1.1.11
 	fnv@1.0.7
 	foldhash@0.2.0
 	form_urlencoded@1.2.3
 	fs-set-times@0.20.4
-	fs_extra@1.3.0
 	funty@2.0.0
 	futures-channel@0.3.34
 	futures-core@0.3.34
@@ -238,9 +236,9 @@ CRATES="
 	getrandom@0.2.17
 	getrandom@0.3.4
 	getrandom@0.4.4
-	getset@0.1.7
+	getset@0.1.8
 	ghash@0.5.1
-	gimli@0.34.0
+	gimli@0.34.1
 	glob@0.3.4
 	globset@0.4.22
 	granit-parser@2.2.0
@@ -255,7 +253,7 @@ CRATES="
 	hashbrown@0.16.1
 	hashbrown@0.17.2
 	hashlink@0.11.1
-	hashlink@0.12.2
+	hashlink@0.12.3
 	hashlink@0.8.4
 	heck@0.5.0
 	hermit-abi@0.5.3
@@ -272,12 +270,11 @@ CRATES="
 	http@0.2.12
 	http@1.6.0
 	httparse@1.10.1
-	httpdate@1.0.3
-	humantime@2.4.0
-	hybrid-array@0.4.15
-	hyper-rustls@0.27.10
+	httpdate@1.0.4
+	hybrid-array@0.4.16
+	hyper-rustls@0.27.11
 	hyper-timeout@0.4.1
-	hyper-util@0.1.21
+	hyper-util@0.1.22
 	hyper@0.14.32
 	hyper@1.13.1
 	iana-time-zone-haiku@0.1.2
@@ -300,7 +297,7 @@ CRATES="
 	idna@1.1.0
 	idna_adapter@1.2.2
 	indexmap@1.9.3
-	indexmap@2.14.2
+	indexmap@2.15.0
 	inout@0.1.4
 	inout@0.2.6
 	insta@1.49.0
@@ -317,6 +314,7 @@ CRATES="
 	itertools@0.13.0
 	itertools@0.14.0
 	itertools@0.15.0
+	itertools@0.16.0
 	itoa@1.0.19
 	jiff-core@0.1.8
 	jiff-core@1.1.1
@@ -328,11 +326,11 @@ CRATES="
 	jiff-tzdb@1.0.0
 	jiff@0.2.46
 	jiff@1.1.1
-	jni-macros@0.22.4
+	jni-macros@0.22.5
 	jni-sys-macros@0.4.1
 	jni-sys@0.4.1
-	jni@0.22.4
-	jobserver@0.1.35
+	jni@0.22.5
+	jobserver@0.1.36
 	js-sys@0.3.107
 	json5@1.3.8
 	jsonc-parser@0.34.2
@@ -349,18 +347,19 @@ CRATES="
 	libm@0.2.16
 	libmimalloc-sys@0.1.49
 	libredox@0.1.25
-	libsqlite3-sys@0.40.0
+	libsqlite3-sys@0.41.0
 	libyaml-rs@0.3.0
 	line-index@0.1.2
-	link-section@0.19.4
+	link-section@0.19.5
 	linux-raw-sys@0.12.1
 	linux-raw-sys@0.4.15
 	litemap@0.8.3
 	litrs@1.1.0
 	lock_api@0.4.14
+	lock_api@0.5.0
 	log@0.4.35
 	lru-slab@0.1.3
-	lzma-rust2@0.26.0
+	lzma-rust2@0.26.1
 	matchers@0.2.0
 	matchit@0.7.3
 	matchit@0.8.4
@@ -376,7 +375,7 @@ CRATES="
 	mime@0.3.18
 	minimal-lexical@0.2.1
 	miniz_oxide@0.9.1
-	mio@1.2.5
+	mio@1.2.6
 	mockito@1.7.2
 	monch@0.6.0
 	multiversion_no_op@1.0.0
@@ -386,7 +385,6 @@ CRATES="
 	napi-sys@3.4.1
 	napi@3.17.0
 	nix@0.29.0
-	nix@0.31.4
 	nix@0.32.0
 	nohash-hasher@0.2.0
 	nom@7.1.3
@@ -411,7 +409,7 @@ CRATES="
 	objc2@0.6.5
 	object@0.40.0
 	object@0.41.1
-	object_store@0.14.2
+	object_store@0.14.3
 	ocb3@0.1.0
 	once_cell@1.21.4
 	once_cell_polyfill@1.70.2
@@ -433,6 +431,8 @@ CRATES="
 	papergrid@0.18.0
 	parking@2.2.1
 	parking_lot@0.12.5
+	parking_lot@0.13.0
+	parking_lot_core@0.10.0
 	parking_lot_core@0.9.12
 	password-hash@0.5.0
 	path-dedot@3.1.1
@@ -441,11 +441,11 @@ CRATES="
 	peeking_take_while@0.1.2
 	pem-rfc7468@0.7.0
 	pem-rfc7468@1.0.0
-	pem@4.0.0
+	pem@4.0.1
 	pep440_rs@0.7.3
 	pep508_rs@0.9.2
 	percent-encoding@2.3.2
-	pgp@0.22.0
+	pgp@0.22.1
 	phf@0.11.3
 	phf_codegen@0.11.3
 	phf_generator@0.11.3
@@ -486,7 +486,7 @@ CRATES="
 	prost@0.14.6
 	pubgrub@0.4.0
 	qrcode@0.15.0
-	quick-xml@0.41.0
+	quick-xml@0.42.0
 	quinn-proto@0.11.19
 	quinn-udp@0.5.16
 	quinn@0.11.12
@@ -494,7 +494,7 @@ CRATES="
 	r-efi@5.3.0
 	r-efi@7.2.0
 	radium@0.7.0
-	rand@0.10.4
+	rand@0.10.5
 	rand@0.8.8
 	rand@0.9.5
 	rand_chacha@0.3.1
@@ -507,6 +507,7 @@ CRATES="
 	rayon-core@1.13.0
 	rayon@1.12.0
 	redox_syscall@0.5.18
+	redox_syscall@0.9.5
 	redox_users@0.5.3
 	ref-cast-impl@1.0.27
 	ref-cast@1.0.27
@@ -525,10 +526,10 @@ CRATES="
 	rmp@0.8.15
 	rsa@0.9.10
 	rsqlite-vfs@0.2.0
-	rusqlite@0.43.0
+	rusqlite@0.44.0
 	rustc-demangle@0.1.28
 	rustc-hash@1.1.0
-	rustc-hash@2.1.4
+	rustc-hash@2.1.5
 	rustc_version@0.4.1
 	rustix-linux-procfs@0.1.1
 	rustix@0.38.44
@@ -538,7 +539,7 @@ CRATES="
 	rustls-platform-verifier-android@0.2.0
 	rustls-platform-verifier@0.7.1
 	rustls-webpki@0.103.17
-	rustls@0.23.48
+	rustls@0.23.49
 	rustversion@1.0.23
 	ryu-js@1.0.4
 	ryu@1.0.23
@@ -603,22 +604,22 @@ CRATES="
 	simd_cesu8@1.2.1
 	simdutf8@0.1.5
 	similar@2.7.0
-	similar@3.2.1
-	siphasher@1.0.4
+	similar@3.3.0
+	siphasher@1.0.5
 	slab@0.4.12
 	smallvec@1.16.6
 	smart-default@0.7.1
 	snafu-derive@0.9.2
 	snafu@0.9.2
 	socket2@0.5.10
-	socket2@0.6.5
+	socket2@0.6.7
 	spdx@0.13.8
 	spin@0.10.1
 	spin@0.9.9
 	spki@0.7.3
 	spki@0.8.1
 	split-first-char@2.0.1
-	sqlite-wasm-rs@0.6.3
+	sqlite-wasm-rs@0.7.1
 	sqlx-core@0.9.1
 	sqlx-macros-core@0.9.1
 	sqlx-macros@0.9.1
@@ -675,7 +676,7 @@ CRATES="
 	tokio-rustls@0.26.6
 	tokio-stream@0.1.19
 	tokio-util@0.7.20
-	tokio@1.54.1
+	tokio@1.54.2
 	toml@1.2.3+spec-1.1.0
 	toml_datetime@1.1.3+spec-1.1.0
 	toml_parser@1.1.7+spec-1.1.0
@@ -689,16 +690,16 @@ CRATES="
 	tower-service@0.3.3
 	tower@0.4.13
 	tower@0.5.3
-	tracing-attributes@0.1.31
-	tracing-core@0.1.36
+	tracing-attributes@0.1.32
+	tracing-core@0.1.37
 	tracing-log@0.2.0
-	tracing-serde@0.2.0
-	tracing-subscriber@0.3.23
-	tracing@0.1.44
+	tracing-serde@0.2.1
+	tracing-subscriber@0.3.24
+	tracing@0.1.45
 	tree-sitter-iter@1.33.1
 	tree-sitter-language@0.1.9
 	tree-sitter-yaml@0.7.2
-	tree-sitter@0.27.2
+	tree-sitter@0.27.3
 	try-lock@0.2.5
 	twofish@0.7.1
 	typed-path@0.13.0
@@ -735,7 +736,7 @@ CRATES="
 	vte@0.14.1
 	wait-timeout@0.2.1
 	walkdir@2.5.1
-	walkdir@3.1.0
+	walkdir@3.1.1
 	want@0.3.2
 	wasi@0.11.1+wasi-snapshot-preview1
 	wasip2@1.0.4+wasi-0.2.12
@@ -762,6 +763,7 @@ CRATES="
 	windows-future@0.3.2
 	windows-implement@0.60.2
 	windows-interface@0.59.3
+	windows-link@0.100.0
 	windows-link@0.101.0
 	windows-link@0.2.1
 	windows-numerics@0.3.1
@@ -811,13 +813,13 @@ CRATES="
 	zerovec-derive@0.11.7
 	zerovec@0.11.9
 	zip@9.9.0
-	zlib-rs@0.6.9
+	zlib-rs@0.6.10
 	zmij@1.0.23
 	zopfli@0.8.4
 	zstd-safe@8.4.0
 	zstd-sys@2.2.0+zstd.1.6.0
 	zstd@0.14.5
-	zune-inflate@0.2.54
+	zune-inflate@0.2.55
 "
 
 declare -A GIT_CRATES=(
@@ -829,7 +831,7 @@ declare -A GIT_CRATES=(
 	[libsql-sys]='https://github.com/pnpm/libsql;ab8a7516c7d32d6fdd0f68d59956c6233f9f11d4;libsql-%commit%/libsql-sys'
 	[libsql]='https://github.com/pnpm/libsql;ab8a7516c7d32d6fdd0f68d59956c6233f9f11d4;libsql-%commit%/libsql'
 	[libsql_replication]='https://github.com/pnpm/libsql;ab8a7516c7d32d6fdd0f68d59956c6233f9f11d4;libsql-%commit%/libsql-replication'
-	[node-semver]='https://github.com/pnpm/node-semver-rs;d7e467fbdc3af8127ab208809a66c3946cb5d7af;node-semver-rs-%commit%'
+	[node-semver]='https://github.com/pnpm/node-semver-rs;35c62d50b64e4a945d578c0b1687f0f5dc8dd209;node-semver-rs-%commit%'
 )
 
 RUST_MIN_VER="1.97.0"
