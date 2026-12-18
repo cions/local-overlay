@@ -15,7 +15,7 @@ KEYWORDS="~amd64"
 RESTRICT="mirror test"
 
 RDEPEND="!dev-lang/typescript-bin"
-BDEPEND=">=dev-lang/go-1.26"
+BDEPEND=">=dev-lang/go-1.27"
 
 MY_P="TypeScript-${PV}"
 S="${WORKDIR}/${MY_P}/tsc"
@@ -32,19 +32,17 @@ src_unpack() {
 }
 
 src_compile() {
-	ego build -tags="noembed" -o tsgo ./cmd/tsgo
+	ego build -tags="noembed" ./cmd/tsc
 }
 
 src_install() {
 	local libdir="/usr/lib/typescript"
 
 	exeinto "${libdir}"
-	newexe tsgo tsc
+	doexe tsc
 
 	insinto "${libdir}"
 	doins internal/bundled/libs/*.d.ts
 
 	dosym -r "${libdir}"/tsc /usr/bin/tsc
-
-	dodoc README.md NOTICE.txt
 }
